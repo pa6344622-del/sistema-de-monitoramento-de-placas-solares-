@@ -1,74 +1,102 @@
-# sistema-de-monitoramento-de-placas-solares-
-projeto criado para estudo e para aprender usa o python em situaçoes de monitoramento de placas.
-"""
-Projeto de Monitoramento e Placas Solares
-Mensagem de boas-vindas do projeto.
-"""
+# ☀️ Sistema de Monitoramento de Placas Solares
 
-from datetime import datetime
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Status](https://img.shields.io/badge/Status-em%20desenvolvimento-F59E0B?style=for-the-badge)](#-status-do-projeto)
 
-NOME_PROJETO = "Monitoramento de Placas Solares"
-VERSAO = "1.0.0"
-AUTOR = "Pedro Antônio de Almeida Lino"
+Projeto em Python criado para estudo e aprendizado sobre o monitoramento de placas solares.
 
+> ⚡ Uma aplicação simples em linha de comando para acompanhar, no futuro, a geração de energia e as condições do ambiente.
 
-def saudacao_por_horario():
-    """Retorna a saudação de acordo com a hora do dia."""
-    hora = datetime.now().hour
-    if hora < 12:
-        return "Bom dia"
-    elif hora < 18:
-        return "Boa tarde"
-    return "Boa noite"
+---
 
+## 🎯 Objetivos
 
-def exibir_boas_vindas():
-    linha = "=" * 56
-    print(linha)
-    print(f"{saudacao_por_horario()}! Seja bem-vindo(a) ao projeto".center(56))
-    print(NOME_PROJETO.upper().center(56))
-    print(linha)
-    print(f"Versão : {VERSAO}")
-    print(f"Autor  : {AUTOR}")
-    print(f"Data   : {datetime.now().strftime('%d/%m/%Y %H:%M')}")
-    print(linha)
-    print("Este projeto tem como objetivo:")
-    print("  - Monitorar a geração de energia das placas solares")
-    print("  - Acompanhar temperatura e condições do ambiente")
-    print("  - Apoiar a economia e o uso eficiente de energia")
-    print(linha)
+- Monitorar a geração de energia das placas solares.
+- Acompanhar temperatura e condições ambientais.
+- Apoiar o uso eficiente de energia.
+- Praticar organização de projetos Python.
 
+---
 
-def exibir_menu():
-    print("O que deseja fazer?")
-    print("  [1] Ver leitura atual dos sensores")
-    print("  [2] Ver histórico de monitoramento")
-    print("  [3] Sobre o projeto")
-    print("  [0] Sair")
+## ✨ Funcionalidades atuais
 
+| Recurso | Status |
+| --- | :---: |
+| Tela de boas-vindas | ✅ |
+| Saudação por horário | ✅ |
+| Menu interativo | ✅ |
+| Informações sobre o projeto | ✅ |
+| Leitura dos sensores | 🚧 |
+| Histórico de monitoramento | 🚧 |
 
-def main():
-    exibir_boas_vindas()
-    exibir_menu()
+---
 
-    # O menu aparece só uma vez. Se a opção for inválida,
-    # pede apenas a opção de novo, sem repetir o menu.
-    while True:
-        opcao = input("\nEscolha uma opção: ").strip()
+## 📁 Estrutura do projeto
 
-        if opcao == "1":
-            print("\n[Em breve] Leitura dos sensores ainda não implementada.")
-        elif opcao == "2":
-            print("\n[Em breve] Histórico ainda não implementado.")
-        elif opcao == "3":
-            print(f"\n{NOME_PROJETO} v{VERSAO} - desenvolvido por {AUTOR}.")
-        elif opcao == "0":
-            print("\nObrigado por visitar o projeto. Até logo!")
-        else:
-            print("Opção inválida. Digite 0, 1, 2 ou 3.")
-            continue
-        break
+```text
+.
+├── main.py                    # Ponto de entrada da aplicação
+├── README.md                  # Documentação do projeto
+├── monitoramento/
+│   ├── __init__.py            # Pacote principal
+│   ├── config.py              # Constantes do projeto
+│   └── interface.py           # Interface e interação
+└── tests/
+    └── test_interface.py      # Testes da interface
+```
 
+---
 
-if __name__ == "__main__":
-    main()
+## 🚀 Como executar
+
+### Pré-requisitos
+
+- Python 3 instalado.
+
+### Passo a passo
+
+1. Clone o repositório:
+
+   ```bash
+   git clone https://github.com/pa6344622-del/sistema-de-monitoramento-de-placas-solares-.git
+   ```
+
+2. Entre na pasta do projeto:
+
+   ```bash
+   cd sistema-de-monitoramento-de-placas-solares-
+   ```
+
+3. Execute a aplicação:
+
+   ```bash
+   python main.py
+   ```
+
+---
+
+## 🧪 Como testar
+
+Execute todos os testes com:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+---
+
+## 📌 Status do projeto
+
+O projeto está em fase inicial de desenvolvimento. A interface principal já está organizada e testada, enquanto os recursos de sensores e histórico serão implementados nas próximas versões.
+
+---
+
+## 👨‍💻 Autor
+
+Desenvolvido por **Pedro Antônio de Almeida Lino**.
+
+---
+
+## 📄 Licença
+
+Este projeto está disponível para fins de estudo e aprendizado.
